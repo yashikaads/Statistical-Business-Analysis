@@ -1,0 +1,90 @@
+==================================================
+HYPOTHESIS TEST RESULTS
+Statistical Business Analysis - Week 7 Project
+==================================================
+
+--------------------------------------------------
+TEST 1: Independent T-Test
+--------------------------------------------------
+Question: Does MonthlyCharges differ significantly between
+customers who churned and customers who did not churn?
+
+Null Hypothesis (H0): There is no significant difference in
+MonthlyCharges between churned and non-churned customers.
+
+Alternative Hypothesis (H1): There is a significant difference
+in MonthlyCharges between churned and non-churned customers.
+
+Group 1 (Churned = Yes) sample size: [ INSERT n1 ]
+Group 2 (Churned = No) sample size:  [ INSERT n2 ]
+
+T-statistic: [ INSERT t_stat ]
+P-value:     [ INSERT p_value ]
+
+Significance level: 0.05
+
+Conclusion: [ INSERT: "Significant difference found - reject H0"
+             OR "No significant difference - fail to reject H0" ]
+
+Interpretation: [ INSERT one sentence in plain English, e.g.
+"Churned customers pay significantly higher/lower monthly
+charges on average than retained customers." ]
+
+
+--------------------------------------------------
+TEST 2: One-Way ANOVA
+--------------------------------------------------
+Question: Does average Revenue differ significantly across
+sales regions (North, South, East[, West])?
+
+Null Hypothesis (H0): All region groups have the same mean revenue.
+
+Alternative Hypothesis (H1): At least one region's mean revenue
+differs significantly from the others.
+
+Group sizes:
+  North: [ INSERT n ]
+  South: [ INSERT n ]
+  East:  [ INSERT n ]
+
+F-statistic: [ INSERT f_stat ]
+P-value:     [ INSERT p_value ]
+
+Significance level: 0.05
+
+Conclusion: [ INSERT: "Significant difference found among groups"
+             OR "No significant difference among groups" ]
+
+Interpretation: [ INSERT one sentence, e.g.
+"At least one region generates significantly different average
+revenue compared to the others, suggesting regional factors
+influence sales performance." ]
+
+
+--------------------------------------------------
+TEST 3: [ INSERT test name, e.g. second t-test on a different pair ]
+--------------------------------------------------
+Question: [ INSERT ]
+
+Null Hypothesis (H0): [ INSERT ]
+Alternative Hypothesis (H1): [ INSERT ]
+
+Test statistic: [ INSERT ]
+P-value:        [ INSERT ]
+
+Significance level: 0.05
+
+Conclusion: [ INSERT ]
+Interpretation: [ INSERT ]
+
+
+==================================================
+SUMMARY
+==================================================
+Total hypothesis tests performed: 3
+Tests showing statistical significance (p < 0.05): [ INSERT count ]
+Tests showing no statistical significance: [ INSERT count ]
+
+Overall takeaway: [ INSERT 1-2 sentences summarizing what these
+tests collectively tell the business, e.g. which factors matter
+most for revenue and churn based on the significant results above. ]
