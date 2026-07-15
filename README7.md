@@ -57,25 +57,23 @@ Statistical analysis project completed as part of **The Developers Arena** inter
 
 ## Key Findings
 
-*[ Insert your top 3-4 findings here once you've run the full analysis, e.g.: ]*
-
-- Average sales: **[ INSERT ]** ± **[ INSERT ]** (95% CI)
-- Correlation between marketing spend and revenue: **[ INSERT ]**
-- Marketing spend's effect on revenue: **p = [ INSERT ]** — **[ significant / not significant ]**
-- Churned customers **[ do / do not ]** show significantly different monthly charges (p = **[ INSERT ]**)
+-Average Sales 123650.48 +- 19874.13232919322 95% CI
+-Correation(Sales Marketing) -0.0422796203315888
+-Marketing Affects Sale p= 3.882163217636673e-13
 
 ## Visualizations
 
-*[ Add screenshots of your charts below ]*
-
 **Distribution & Normality (Day 2)**
-`[ screenshot: histogram + Q-Q plot ]`
+`<Figure size 640x480 with 1 Axes><img width="611" height="454" alt="image" src="https://github.com/user-attachments/assets/5805dc01-be42-4408-82ec-c4afe531ee8f" />
+<Figure size 640x480 with 1 Axes><img width="593" height="454" alt="image" src="https://github.com/user-attachments/assets/311d62bf-1d96-4e42-96ac-b9cf42a7a9a1" />
 
 **Correlation Heatmap (Day 3)**
-`[ screenshot: heatmap ]`
+``<Figure size 640x480 with 2 Axes><img width="515" height="434" alt="image" src="https://github.com/user-attachments/assets/6f6f1e0d-2db2-4be3-94aa-a9f4bfb773d5" />
+
 
 **Regression Line (Day 6)**
-`[ screenshot: scatter plot with fitted line ]`
+`<Figure size 640x480 with 1 Axes><img width="590" height="454" alt="image" src="https://github.com/user-attachments/assets/d1584c26-ef30-4861-9602-d0fbc68d90a1" />
+
 
 ## Tech Stack
 
